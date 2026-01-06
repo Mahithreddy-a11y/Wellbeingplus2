@@ -20,8 +20,7 @@ import com.example.wellbeingplus.data.remote.QuoteApiService
 class WellnessViewModel(
     private val repository: WellnessRepository
 ) : ViewModel() {
-
-
+    
 
     // --- Core data ---
     private val _entries = MutableStateFlow<List<WellnessEntry>>(emptyList())
